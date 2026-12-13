@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FAYROOZ MOTARJEM</string>
+    <string name="app_name_full">FAYROOZ MOTARJEM – فيروز مترجم</string>
+    <string name="system_status">حالة الترجمة</string>
+    <string name="status_connected">الترجمة المباشرة تعمل</string>
+    <string name="status_disconnected">جاهز</string>
+    <string name="target_dubbing_language">لغة الترجمة</string>
+    <string name="select_language">اختار اللغة</string>
+    <string name="no_results_found">ما لكينا نتائج</string>
+    <string name="floating_widget">النافذة العائمة</string>
+    <string name="enable_overlay">فعّل الظهور فوق التطبيقات حتى تستخدم النافذة العائمة</string>
+    <string name="grant_permission_widget">امنح صلاحية الظهور فوق التطبيقات</string>
+    <string name="btn_stop">إيقاف الترجمة</string>
+    <string name="btn_start">بدء الترجمة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="openai_api_key">مفتاح OpenAI API</string>
+    <string name="dubbing_volume">مستوى صوت الدبلجة: %1$d%%</string>
+    <string name="original_volume">مستوى الصوت الأصلي: %1$d%%</string>
+    <string name="volume_description">تحكم بصوت الترجمة والصوت الأصلي كل واحد بشكل مستقل.</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="settings_saved">انحفظت الإعدادات</string>
+    <string name="hide">إخفاء</string>
+    <string name="show">إظهار</string>
+    <string name="get_api_key">الحصول على مفتاح OpenAI API</string>
+    <string name="api_key_guide">أدخل مفتاح OpenAI API. خدمة الترجمة المباشرة مدفوعة حسب مدة الصوت، وماكو استخدام مجاني دائم. المفتاح مشفّر عند التخزين لكنه يكون بذاكرة التطبيق أثناء التشغيل؛ لا تشارك APK مع مفتاحك.</string>
+    <string name="help_title">طريقة استخدام فيروز مترجم</string>
+    <string name="help_content">1. افتح الإعدادات وأدخل مفتاح OpenAI API.\n2. اختار لغة الإخراج.\n3. اضبط صوت الترجمة والصوت الأصلي.\n4. اضغط بدء الترجمة ووافق على نافذة التقاط صوت الجهاز.\n5. بعض التطبيقات أو الفيديوهات المحمية تمنع التقاط الصوت الداخلي.</string>
+    <string name="close">إغلاق</string>
+    <string name="dubbing_mode">وضع الترجمة</string>
+    <string name="mode_hybrid">صوت الترجمة مع النص</string>
+    <string name="mode_audio_only">الصوت فقط</string>
+    <string name="mode_subtitle_only">النص فقط</string>
+    <string name="live_subtitles">الترجمة المباشرة</string>
+    <string name="subtitles_preview">نص الترجمة المباشرة</string>
+    <string name="subtitles_waiting">بانتظار الكلام...</string>
+    <string name="audio_mixer">التحكم بالصوت</string>
+    <string name="dubbed_voice_volume">صوت الترجمة</string>
+    <string name="original_media_volume">صوت الفيديو الأصلي</string>
+    <string name="dual_subtitles">النص الأصلي والمترجم</string>
+    <string name="dual_subtitles_desc">عرض الكلام الأصلي مع النص المترجم</string>
+    <string name="mute_dubbing">كتم صوت الترجمة</string>
+    <string name="mute_original">كتم الصوت الأصلي</string>
+</resources>
